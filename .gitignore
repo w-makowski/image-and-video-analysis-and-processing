@@ -13,3 +13,8 @@ wheels/
 lab0
 notes.txt
 *_exp.ipynb
+exps/
+lab5/Lab5_zadania/images/
+lab6/*
+!lab6/Lab6_zadanie.ipynb
+*_teoria
